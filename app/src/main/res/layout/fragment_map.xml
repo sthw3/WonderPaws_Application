@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/map_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F7F4EA">
+
+    <FrameLayout
+        android:id="@+id/map_container"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        xmlns:app="http://schemas.android.com/apk/res-auto"
+        android:id="@+id/btnRefresh"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|end"
+        android:layout_marginEnd="8dp"
+        android:layout_marginBottom="215dp"
+        android:contentDescription="Refresh map"
+        android:src="@drawable/refresh"
+        app:fabCustomSize="38dp"
+        app:maxImageSize="22dp"
+        app:shapeAppearanceOverlay="@style/RefreshShape"
+        app:backgroundTint="#4E342E"
+        app:tint="#FFFFFF"/>
+</FrameLayout>

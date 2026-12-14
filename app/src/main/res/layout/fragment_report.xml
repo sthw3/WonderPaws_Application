@@ -1,0 +1,246 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F7F4EA"
+    android:fillViewport="true"
+    android:paddingBottom="120dp"
+    android:clipToPadding="false">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Report an Animal"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="#403820"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Help us locate and care for stray animals."
+            android:textSize="14sp"
+            android:textColor="#81765F"
+            android:layout_marginTop="5dp"
+            android:layout_marginBottom="22dp"/>
+
+        <!-- Card 1: Name -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="18dp"
+            android:background="@drawable/bg_report_card">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="01  Your Name"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="#403820"
+                android:layout_marginBottom="12dp"/>
+
+            <EditText
+                android:id="@+id/etName"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:hint="Enter your name"
+                android:inputType="textPersonName"
+                android:padding="14dp"
+                android:textSize="14sp"
+                android:textColor="#403820"
+                android:textColorHint="#A49A85"
+                android:background="@drawable/bg_report_input"/>
+        </LinearLayout>
+
+        <!-- Card 2: Animal Information -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="18dp"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/bg_report_card">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="02  Animal Information"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="#403820"
+                android:layout_marginBottom="18dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Animal Type"
+                android:textStyle="bold"
+                android:textColor="#514832"
+                android:textSize="14sp"/>
+
+            <Spinner
+                android:id="@+id/spinnerAnimalType"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginTop="6dp"
+                android:layout_marginBottom="14dp"
+                android:background="@drawable/bg_report_input"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Category"
+                android:textStyle="bold"
+                android:textColor="#514832"
+                android:textSize="14sp"/>
+
+            <Spinner
+                android:id="@+id/spinnerCondition"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginTop="6dp"
+                android:layout_marginBottom="14dp"
+                android:background="@drawable/bg_report_input"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Current Situation"
+                android:textStyle="bold"
+                android:textColor="#514832"
+                android:textSize="14sp"/>
+
+            <EditText
+                android:id="@+id/etSituation"
+                android:layout_width="match_parent"
+                android:layout_height="120dp"
+                android:hint="Describe what is happening..."
+                android:gravity="top"
+                android:padding="14dp"
+                android:textSize="14sp"
+                android:textColor="#403820"
+                android:textColorHint="#A49A85"
+                android:inputType="textMultiLine"
+                android:background="@drawable/bg_report_input"
+                android:layout_marginTop="6dp"/>
+        </LinearLayout>
+
+        <!-- Card 3: Location -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="18dp"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/bg_report_card">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="03  Animal Location"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="#403820"
+                android:layout_marginBottom="10dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Where did you spot the animal?"
+                android:textSize="14sp"
+                android:textColor="#81765F"
+                android:layout_marginBottom="12dp"/>
+
+            <TextView
+                android:id="@+id/tvSelectedLocation"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="No location selected"
+                android:textSize="14sp"
+                android:textColor="#81765F"
+                android:padding="14dp"
+                android:background="@drawable/bg_report_input"/>
+
+            <Button
+                android:id="@+id/btnChooseLocation"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:text="Choose Location on Map"
+                android:textAllCaps="false"
+                android:textStyle="bold"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#806C43"
+                android:layout_marginTop="12dp"/>
+        </LinearLayout>
+
+        <!-- Card 4: Photo -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="18dp"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/bg_report_card">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="04  Photo Evidence"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="#403820"
+                android:layout_marginBottom="8dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Upload a picture to help identify the animal."
+                android:textSize="14sp"
+                android:textColor="#81765F"
+                android:layout_marginBottom="14dp"/>
+
+            <ImageView
+                android:id="@+id/imgAnimal"
+                android:layout_width="match_parent"
+                android:layout_height="180dp"
+                android:background="@drawable/bg_report_input"
+                android:scaleType="centerCrop"
+                android:contentDescription="Selected animal picture"
+                android:visibility="gone"/>
+
+            <Button
+                android:id="@+id/btnUploadPhoto"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:text="Upload Animal Picture"
+                android:textAllCaps="false"
+                android:textStyle="bold"
+                android:textColor="#806C43"
+                android:backgroundTint="#EFE8D8"
+                android:layout_marginTop="8dp"/>
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnSubmitReport"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="Submit Report"
+            android:textAllCaps="false"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#51452D"
+            android:layout_marginTop="22dp"
+            android:layout_marginBottom="20dp"/>
+
+    </LinearLayout>
+</ScrollView>

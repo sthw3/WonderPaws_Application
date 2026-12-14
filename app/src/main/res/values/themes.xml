@@ -1,0 +1,31 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.PawsTrail_Application" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:windowSplashScreenBackground" tools:targetApi="31">#E7D7A1</item>
+    </style>
+
+    <style name="Theme.PawsTrail" parent="Base.Theme.PawsTrail_Application" />
+
+    <style name="NavIndicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:color">#4E342E</item>
+        <item name="android:width">64dp</item>
+        <item name="android:height">32dp</item>
+    </style>
+
+    <style name="RoundedPhoto" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">12dp</item>
+    </style>
+
+    <style name="RefreshShape" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">2dp</item>
+    </style>
+
+    <style name="PawDialog" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="colorSurfaceContainerHigh">#F7F4EA</item>  <!-- background -->
+        <item name="colorOnSurface">#403820</item>             <!-- title -->
+        <item name="colorOnSurfaceVariant">#6B6048</item>      <!-- details -->
+        <item name="colorPrimary">#806C43</item>               <!-- Close button -->
+    </style>
+</resources>
